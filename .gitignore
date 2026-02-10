@@ -7,9 +7,8 @@ secrets.toml
 
 
 # 2. LOCAL DATA & DATABASE
-data/source_docs/
 vector_db/
-chroma_db/
+*.pdf
 chroma.sqlite3
 
 
