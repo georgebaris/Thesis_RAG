@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langchain-chroma
+pypdf
+python-dotenv
+chromadb
+fpdf
+requests
+renumics

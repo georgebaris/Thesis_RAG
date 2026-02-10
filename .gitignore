@@ -1,0 +1,15 @@
+# 1. SECURITY (Crucial)
+.env
+.env.local
+secrets.toml
+*.pem
+*.key
+
+
+# 2. LOCAL DATA & DATABASE
+data/source_docs/
+vector_db/
+chroma_db/
+chroma.sqlite3
+
+
